@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkout · Fernwood</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;600&display=swap"><link rel="stylesheet" href="styles.css"></head><body><header class="nav"><a class="logo" href="index.html">Fernwood</a><nav><a href="index.html">Shop</a><a href="payment.html">Cart</a><a class="btn ghost" href="login.html">Log in</a></nav></header>
+<div class="checkout" id="checkout"><form id="pay" novalidate style="width:100%;max-width:520px"><h1>Checkout</h1>
+<label for="cname">Name on card</label><input id="cname" autocomplete="cc-name"><p class="err" data-for="cname"></p>
+<label for="card">Card number</label><input id="card" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456"><p class="err" data-for="card"></p>
+<div class="split"><div><label for="exp">Expiry (MM/YY)</label><input id="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="08/28"><p class="err" data-for="exp"></p></div>
+<div><label for="cvv">CVV</label><input id="cvv" inputmode="numeric" autocomplete="cc-csc" maxlength="4"><p class="err" data-for="cvv"></p></div></div>
+<button class="btn" type="submit">Pay now</button></form>
+<aside class="summary"><h2>Your order</h2><ul id="items"></ul><div class="total"><span>Total</span><span id="total">₹0</span></div></aside></div>
+<div class="done hidden" id="done"><div class="tick">🌱</div><h1>Thank you, your order is placed.</h1><p>We'll email a receipt and pack your plants within two days.</p><a class="btn" href="index.html">Back to the shop</a></div>
+<script src="script.js"></script></body></html>
